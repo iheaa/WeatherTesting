@@ -26,4 +26,4 @@ Aplikasi ini dibuat untuk menampilkan informasi cuaca saat ini berdasarkan lokas
 **Catatan Belajar:**
 Aplikasi ini adalah langkah awal saya di dunia mobile development. Target selanjutnya adalah menambahkan animasi cuaca (Lottie) sesuai kondisi cuaca yang muncul. Daerahnya cuman muncul di banyumas doang jir lah belum tak ubah awkoakowk
 
-Dibuat dengan ❤️ oleh [Nama Kamu]
+Youtube : https://www.youtube.com/watch?v=yLtpMqvMgdY
